@@ -1,6 +1,6 @@
 /**
  * App.jsx — Root application component.
- * Assembles all sections into a single-page portfolio layout.
+ * Assembles all sections into a single-page portfolio with smooth transitions.
  */
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -15,7 +15,7 @@ import Contact from "./sections/Contact";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-white font-sans dark:bg-gray-950">
+    <div className="relative min-h-screen overflow-x-hidden bg-gray-50 font-sans transition-colors duration-300 dark:bg-gray-950">
       <Navbar />
 
       <main>

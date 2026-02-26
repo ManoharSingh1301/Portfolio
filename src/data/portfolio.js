@@ -21,15 +21,21 @@ export const personalInfo = {
 
 // ─── About ──────────────────────────────────────────────────
 export const aboutData = {
-  summary: `I am currently working as a Programmer Analyst Trainee at Cognizant (Nov 2025 – Present). 
-Passionate about full‑stack development, AI/ML, cloud technologies, and scalable engineering. 
-Skilled in Java, React, Node.js, and modern backend systems. I enjoy building real-world applications, 
-learning new technologies, and solving problems through clean code and system design.`,
+  tagline: "Coder by passion. Footballer by heart. Engineer by profession.",
+  summary: `I write code the way I play football — with strategy, speed, and an obsession for the perfect pass. 
+By day, I'm a Programmer Analyst Trainee at Cognizant building enterprise-grade systems. By night, I'm 
+hacking away at side projects involving AI, real-time apps, and cloud architecture.
+
+I've represented Uttarakhand in national-level football — twice — and that competitive fire fuels everything 
+I build. Whether it's cracking 500+ DSA problems on LeetCode or shipping a full-stack application from 
+scratch, I treat every challenge like a match I refuse to lose.
+
+Currently obsessed with: scalable backend systems, generative AI, and building things that actually matter.`,
   highlights: [
-    "Full-Stack Development",
-    "AI / Machine Learning",
-    "Cloud Technologies",
-    "System Design",
+    { label: "500+", description: "Problems Solved" },
+    { label: "3+", description: "Internships" },
+    { label: "8.0", description: "CGPA" },
+    { label: "2x", description: "National Football" },
   ],
 };
 
